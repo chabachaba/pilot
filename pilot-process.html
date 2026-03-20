@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ru" xmlns:mso="urn:schemas-microsoft-com:office:office" xmlns:msdt="uuid:C2F41010-65B3-11d1-A29F-00AA00C14882">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Запуск ИТ пилотов — ALTYNALMAS</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',system-ui,sans-serif;background:#fff;color:#1a1a2e;padding:28px 20px 48px;max-width:680px;margin:0 auto}
+.hdr{display:flex;align-items:center;gap:12px;margin-bottom:28px;padding-bottom:18px;border-bottom:1.5px solid #002B4C}
+.hdr-mark{width:4px;height:36px;background:#B8960C;border-radius:2px;flex-shrink:0}
+.hdr-title{font-size:16px;font-weight:600;color:#002B4C;letter-spacing:-0.2px}
+.hdr-sub{font-size:11px;color:#888;margin-top:2px}
+.roles{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:24px}
+.role{display:flex;align-items:center;gap:6px;font-size:11px;color:#666}
+.role-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.rd-i{background:#002B4C}.rd-d{background:#B8960C}.rd-u{background:#5a7a5a}.rd-k{background:#aaa}
+
+/* fork — первый элемент */
+.fork-first{padding:16px 18px;border:1.5px solid #B8960C;border-radius:9px;margin-bottom:24px;background:#fdfaf3}
+.fork-q{font-size:13px;font-weight:600;color:#002B4C;margin-bottom:12px}
+.fork-options{display:flex;gap:10px;flex-wrap:wrap}
+.fork-opt{flex:1;min-width:140px;padding:11px 13px;border-radius:7px;font-size:11px}
+.fork-yes{background:#EBF3FB;border:1px solid #b8d4f0}
+.fork-no{background:#f5f5f5;border:1px solid #e0e0e0}
+.fork-opt-label{font-weight:700;font-size:10px;letter-spacing:0.4px;margin-bottom:5px}
+.fork-yes .fork-opt-label{color:#1456A0}
+.fork-no .fork-opt-label{color:#555}
+.fork-opt-text{color:#555;line-height:1.55}
+
+.phase-label{font-size:9px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#B8960C;margin:22px 0 10px;display:flex;align-items:center;gap:8px}
+.phase-label::after{content:'';flex:1;height:1px;background:#f0e8d0}
+
+.step-row{display:flex;gap:0}
+.spine{display:flex;flex-direction:column;align-items:center;width:32px;flex-shrink:0}
+.spine-dot{width:10px;height:10px;border-radius:50%;background:#fff;border:2px solid #002B4C;flex-shrink:0;margin-top:14px;z-index:1}
+.spine-dot.gold{border-color:#B8960C}
+.spine-dot.gray{border-color:#ccc;background:#f7f7f7}
+.spine-line{width:2px;flex:1;background:#ebebeb;margin-top:2px;margin-bottom:2px}
+
+.card{flex:1;padding:12px 14px;border:1px solid #ebebeb;border-radius:8px;margin-bottom:9px;cursor:pointer;transition:border-color 0.15s;background:#fff}
+.card:hover{border-color:#b8b8b8}
+.card.open{border-color:#002B4C}
+.card-top{display:flex;align-items:flex-start;gap:10px}
+.step-num{font-size:10px;font-weight:700;color:#B8960C;letter-spacing:0.5px;flex-shrink:0;margin-top:2px;min-width:16px}
+.card-body{flex:1;min-width:0}
+.card-title{font-size:13px;font-weight:600;color:#1a1a2e;line-height:1.4}
+.card-sub{font-size:11px;color:#999;margin-top:2px}
+.card-role{flex-shrink:0;display:flex;align-items:center;gap:5px;font-size:10px;color:#999;margin-top:2px}
+.card-detail{font-size:12px;color:#555;margin-top:10px;padding-top:10px;border-top:1px solid #f0f0f0;display:none;line-height:1.7}
+.card.open .card-detail{display:block}
+.chevron{width:14px;height:14px;flex-shrink:0;margin-top:3px;transition:transform 0.2s;color:#ccc}
+.card.open .chevron{transform:rotate(180deg);color:#002B4C}
+
+.skip-note{margin:0 0 10px 32px;display:flex;align-items:center;gap:7px;font-size:11px;color:#1456A0}
+</style>
+
+<!--[if gte mso 9]><xml>
+<mso:CustomDocumentProperties>
+<mso:_dlc_DocId msdt:dt="string">56E5U2TN3T5F-1637431162-214</mso:_dlc_DocId>
+<mso:_dlc_DocIdItemGuid msdt:dt="string">d02971ef-d2be-4114-9e98-2194bdb13160</mso:_dlc_DocIdItemGuid>
+<mso:_dlc_DocIdUrl msdt:dt="string">https://altynalmaskz.sharepoint.com/howto/_layouts/15/DocIdRedir.aspx?ID=56E5U2TN3T5F-1637431162-214, 56E5U2TN3T5F-1637431162-214</mso:_dlc_DocIdUrl>
+</mso:CustomDocumentProperties>
+</xml><![endif]-->
+</head>
+<body>
+
+<div class="hdr">
+  <div class="hdr-mark"></div>
+  <div>
+    <div class="hdr-title">Запуск пилотных ИТ проектов</div>
+    <div class="hdr-sub">ALTYNALMAS &middot; Инструкция для инициаторов</div>
+  </div>
+</div>
+
+<div class="roles">
+  <div class="role"><div class="role-dot rd-i"></div>Инициатор</div>
+  <div class="role"><div class="role-dot rd-d"></div>Деп. цифровизации</div>
+  <div class="role"><div class="role-dot rd-u"></div>Упр. директор</div>
+  <div class="role"><div class="role-dot rd-k"></div>Комитет / Правление</div>
+</div>
+
+<!-- РАЗВИЛКА ПЕРВОЙ -->
+<div class="fork-first">
+  <div class="fork-q">Есть ли у вас понимание поставщика или готового решения?</div>
+  <div class="fork-options">
+    <div class="fork-opt fork-yes">
+      <div class="fork-opt-label">ДА &rarr; пропустить шаги 1–3</div>
+      <div class="fork-opt-text">Сразу к шагу 4 &mdash; разработка бизнес-требований и служебной записки</div>
+    </div>
+    <div class="fork-opt fork-no">
+      <div class="fork-opt-label">НЕТ &rarr; начать с шага 1</div>
+      <div class="fork-opt-text">Подаем заявку в СЭД и проходим оценку в Департаменте цифровизации</div>
+    </div>
+  </div>
+</div>
+
+<!-- ФАЗА 1 -->
+<div class="phase-label">Фаза I &mdash; Инициация</div>
+
+<div class="step-row">
+  <div class="spine"><div class="spine-dot gray"></div><div class="spine-line"></div></div>
+  <div style="flex:1">
+    <div class="card" onclick="this.classList.toggle('open')">
+      <div class="card-top">
+        <div class="step-num">01</div>
+        <div class="card-body">
+          <div class="card-title">Подача заявки на автоматизацию</div>
+          <div class="card-sub">СЭД &rarr; Проектные документы ИТ</div>
+        </div>
+        <div class="card-role"><div class="role-dot rd-i"></div>Инициатор</div>
+        <svg class="chevron" viewBox="0 0 14 14" fill="none"><path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="card-detail">Заявка заполняется напрямую в карточке системы. Содержит 3 элемента: предлагаемое решение, краткое описание автоматизации, ожидаемые эффекты/результаты.</div>
+    </div>
+  </div>
+</div>
+
+<div class="step-row">
+  <div class="spine"><div class="spine-dot gray"></div><div class="spine-line"></div></div>
+  <div style="flex:1">
+    <div class="card" onclick="this.classList.toggle('open')">
+      <div class="card-top">
+        <div class="step-num">02</div>
+        <div class="card-body">
+          <div class="card-title">Оценка и анализ заявки</div>
+          <div class="card-sub">Срок: 5 рабочих дней</div>
+        </div>
+        <div class="card-role"><div class="role-dot rd-d"></div>Деп. цифровизации</div>
+        <svg class="chevron" viewBox="0 0 14 14" fill="none"><path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="card-detail">Проверяется: бизнес-потребность, соответствие ИТ-архитектуре, наличие ресурсов (бюджет, персонал, инфраструктура), потенциальные риски. При наличии вопросов — заявка возвращается инициатору. Иначе — назначается встреча заинтересованных сторон.</div>
+    </div>
+  </div>
+</div>
+
+<div class="step-row">
+  <div class="spine"><div class="spine-dot gray"></div><div class="spine-line"></div></div>
+  <div style="flex:1">
+    <div class="card" onclick="this.classList.toggle('open')">
+      <div class="card-top">
+        <div class="step-num">03</div>
+        <div class="card-body">
+          <div class="card-title">Вынесение решения в СЭД</div>
+          <div class="card-sub">Протокол встречи согласуется и хранится в СЭД</div>
+        </div>
+        <div class="card-role"><div class="role-dot rd-d"></div>Деп. цифровизации</div>
+        <svg class="chevron" viewBox="0 0 14 14" fill="none"><path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="card-detail">По итогам встречи с участием инициатора, ИТ-инфраструктуры и ИТ-архитектуры результаты фиксируются в протоколе и согласуются в СЭД. При одобрении — переход к фазе II.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ФАЗА 2 -->
+<div class="phase-label">Фаза II &mdash; Подготовка</div>
+
+<div class="skip-note">&#8593; инициаторы с готовым решением входят здесь</div>
+
+<div class="step-row">
+  <div class="spine"><div class="spine-dot"></div><div class="spine-line"></div></div>
+  <div style="flex:1">
+    <div class="card" onclick="this.classList.toggle('open')">
+      <div class="card-top">
+        <div class="step-num">04</div>
+        <div class="card-body">
+          <div class="card-title">Разработка бизнес-требований и служебной записки</div>
+          <div class="card-sub">По шаблонам Приложений № 1 и № 2</div>
+        </div>
+        <div class="card-role"><div class="role-dot rd-i"></div>Инициатор</div>
+        <svg class="chevron" viewBox="0 0 14 14" fill="none"><path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="card-detail">Служебная записка включает: описание и цели проекта, бизнес-обоснование, предполагаемый график и бюджет, влияние на другие подразделения, запрос на установку ПО и поддержку ИТ. При работе с внешними вендорами — параллельно заключается NDA.</div>
+    </div>
+  </div>
+</div>
+
+<div class="step-row">
+  <div class="spine"><div class="spine-dot"></div><div class="spine-line"></div></div>
+  <div style="flex:1">
+    <div class="card" onclick="this.classList.toggle('open')">
+      <div class="card-top">
+        <div class="step-num">05</div>
+        <div class="card-body">
+          <div class="card-title">Утверждение бизнес-требований</div>
+          <div class="card-sub">Через модуль «Проектные документы» в СЭД</div>
+        </div>
+        <div class="card-role"><div class="role-dot rd-u"></div>Упр. директор</div>
+        <svg class="chevron" viewBox="0 0 14 14" fill="none"><path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="card-detail">Пакет документов направляется на согласование управляющему директору по цифровизации. Если проект требует закупок — инициатор параллельно инициирует согласование бюджета по ВНД Общества.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ФАЗА 3 -->
+<div class="phase-label">Фаза III &mdash; Пилот</div>
+
+<div class="step-row">
+  <div class="spine"><div class="spine-dot gold"></div><div class="spine-line"></div></div>
+  <div style="flex:1">
+    <div class="card" onclick="this.classList.toggle('open')">
+      <div class="card-top">
+        <div class="step-num">06</div>
+        <div class="card-body">
+          <div class="card-title">Назначение куратора от Управления по цифровизации</div>
+          <div class="card-sub">Куратор сопровождает все последующие шаги</div>
+        </div>
+        <div class="card-role"><div class="role-dot rd-u"></div>Упр. директор</div>
+        <svg class="chevron" viewBox="0 0 14 14" fill="none"><path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="card-detail">Управляющий директор назначает специалиста Управления по цифровизации, ответственного за курирование всех следующих этапов пилотного проекта.</div>
+    </div>
+  </div>
+</div>
+
+<div class="step-row">
+  <div class="spine"><div class="spine-dot gold"></div><div class="spine-line"></div></div>
+  <div style="flex:1">
+    <div class="card" onclick="this.classList.toggle('open')">
+      <div class="card-top">
+        <div class="step-num">07</div>
+        <div class="card-body">
+          <div class="card-title">Проведение пилотного проекта</div>
+          <div class="card-sub">Тестирование · контроль сроков · статус-отчет в СЭД</div>
+        </div>
+        <div class="card-role"><div class="role-dot rd-d"></div>Деп. цифровизации</div>
+        <svg class="chevron" viewBox="0 0 14 14" fill="none"><path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="card-detail">Куратор совместно с инициатором: проводит тестирование ИТ-решения и фиксирует результаты, ведет статус-отчет (хранится в СЭД), актуализирует ТЗ, готовит документы для Комитета по цифровизации.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ФАЗА 4 -->
+<div class="phase-label">Фаза IV &mdash; Масштабирование</div>
+
+<div class="step-row">
+  <div class="spine"><div class="spine-dot"></div><div class="spine-line"></div></div>
+  <div style="flex:1">
+    <div class="card" onclick="this.classList.toggle('open')">
+      <div class="card-top">
+        <div class="step-num">08</div>
+        <div class="card-body">
+          <div class="card-title">Закрепление результатов и отчетность</div>
+          <div class="card-sub">Итоговый статус-отчет хранится в СЭД</div>
+        </div>
+        <div class="card-role"><div class="role-dot rd-d"></div>Деп. цифровизации</div>
+        <svg class="chevron" viewBox="0 0 14 14" fill="none"><path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="card-detail">Фиксируются достигнутые результаты, проблемы и предложения по улучшению. Обновляется ТЗ с актуальными параметрами бюджета, сроков и ресурсов для полноценного запуска.</div>
+    </div>
+  </div>
+</div>
+
+<div class="step-row">
+  <div class="spine"><div class="spine-dot"></div><div class="spine-line"></div></div>
+  <div style="flex:1">
+    <div class="card" onclick="this.classList.toggle('open')">
+      <div class="card-top">
+        <div class="step-num">09</div>
+        <div class="card-body">
+          <div class="card-title">Вынесение на Комитет по цифровизации</div>
+          <div class="card-sub">Решение: запустить · доработать · отказаться</div>
+        </div>
+        <div class="card-role"><div class="role-dot rd-k"></div>Комитет</div>
+        <svg class="chevron" viewBox="0 0 14 14" fill="none"><path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="card-detail">Комитет рассматривает результаты пилота и принимает решение о целесообразности масштабирования. При положительном решении — проект выносится на Правление для включения в бюджеты.</div>
+    </div>
+  </div>
+</div>
+
+<div class="step-row">
+  <div class="spine"><div class="spine-dot gold"></div></div>
+  <div style="flex:1">
+    <div class="card" onclick="this.classList.toggle('open')">
+      <div class="card-top">
+        <div class="step-num">10</div>
+        <div class="card-body">
+          <div class="card-title">Вынесение на Правление и запуск проекта</div>
+          <div class="card-sub">Включение в бюджеты · полноценная реализация</div>
+        </div>
+        <div class="card-role"><div class="role-dot rd-k"></div>Правление</div>
+        <svg class="chevron" viewBox="0 0 14 14" fill="none"><path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="card-detail">Проект включается в бюджеты компании и реализуется в соответствии с Положением об управлении проектами автоматизации и цифровизации.</div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
